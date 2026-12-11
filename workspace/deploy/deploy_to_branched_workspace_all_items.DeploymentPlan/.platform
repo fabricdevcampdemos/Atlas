@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DeploymentPlan",
+    "displayName": "deploy_to_branched_workspace_all_items"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0242cb57-4a62-ab30-40e9-b7ccf089105a"
+  }
+}

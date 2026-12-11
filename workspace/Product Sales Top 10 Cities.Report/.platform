@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Product Sales Top 10 Cities"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e503ba1d-9d46-4be0-855e-d6e8ccf3fabe"
+  }
+}

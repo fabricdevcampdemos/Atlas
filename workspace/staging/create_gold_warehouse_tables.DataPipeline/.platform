@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "create_gold_warehouse_tables"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9cffcf59-29f7-4178-b89d-bbbce8477f8c"
+  }
+}
